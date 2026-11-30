@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>초록반 · 작은 실천, 자라는 숲</title>
+  <link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="#">✳ 초록반<span>GREEN CLASS</span></a><nav><a href="#garden">내 나무</a><a href="#competition">반 대항전</a><a href="#history">실천 기록</a></nav><span class="profile">🌱 초록 실천가</span></header>
+<main>
+  <div class="intro"><div><span class="eyebrow">우리의 작은 행동이 모이면</span><h1>오늘도, 지구를 한 뼘 더 초록하게.</h1><p>사진 한 장으로 실천을 남기고, 나만의 숲을 키워보세요.</p></div><div class="date" id="date"></div></div>
+  <div class="layout">
+  <section class="garden card" id="garden"><div class="card-top"><h2>나의 작은 숲</h2><span class="pill" id="stage-badge">LEVEL 1 · 씨앗</span></div>
+    <div class="landscape"><div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div><div class="hill back"></div><div class="hill front"></div><div id="plant" class="plant">🌰</div><span class="grass g1">✦</span><span class="grass g2">✦</span><span class="grass g3">✦</span></div>
+    <div class="growth"><div><h3 id="tree-title">모든 숲은 작은 씨앗에서</h3><p id="tree-next">첫 실천으로 새싹을 만나보세요.</p></div><b id="points">0 <small>P</small></b></div>
+    <progress id="growth" max="50" value="0" aria-label="다음 성장 단계까지의 점수"></progress><div class="stages"><span>씨앗</span><span>새싹 · 50P</span><span>나무 · 200P</span><span>숲 · 500P</span></div>
+  </section>
+  <section class="upload card"><span class="eyebrow">작은 실천, 큰 변화</span><h2>오늘의 실천 인증하기</h2><p>어떤 초록 행동을 했나요?</p><form id="proof-form"><div class="actions"><label><input type="radio" name="action" value="cup" checked><span>🥤<strong>텀블러 사용</strong><small>+20P</small></span></label><label><input type="radio" name="action" value="reuse"><span>🛍️<strong>다회용품 사용</strong><small>+30P</small></span></label><label><input type="radio" name="action" value="recycle"><span>♻️<strong>분리배출</strong><small>+10P</small></span></label></div>
+    <label class="drop" for="photo"><img id="preview" alt="선택한 인증 사진" hidden><span id="photo-label"><b>＋</b>사진 선택 또는 촬영<small>JPG, PNG, WEBP · 최대 5MB</small></span><input id="photo" type="file" accept="image/jpeg,image/png,image/webp" required></label>
+    <button type="submit" class="primary" id="submit">실천 인증 남기기</button><p class="hint">확인 대기 후, 검수에서 승인하면 점수가 쌓여요.</p></form>
+  </section>
+  </div>
+  <div class="stats" aria-label="실천 통계"><div><span>나의 누적 실천</span><b id="count">0 <small>회</small></b></div><div><span>줄인 일회용품</span><b id="items">0 <small>개</small></b></div><div><span>예상 탄소 절감</span><b id="carbon">0.00 <small>kg</small></b></div><div><span>연속 실천</span><b id="streak">0 <small>일 🔥</small></b></div></div>
+  <div class="lower"><section class="card missions"><div class="card-top"><h2>오늘의 미션</h2><span class="pill">매일 새롭게</span></div><div class="mission"><span class="mission-icon">🥤</span><div><h3>내 컵으로 채우는 하루</h3><p>텀블러 사용을 한 번 인증해요.</p></div><b id="mission-state">+10P</b></div><div class="mission"><span class="mission-icon">🔥</span><div><h3>꾸준함이 만드는 변화</h3><p>3일 연속 실천마다 보너스 +20P</p></div><b id="streak-state">0 / 3일</b></div><p class="hint">미션 보너스는 인증 승인 시 자동으로 반영돼요.</p></section>
+  <section class="card" id="competition"><div class="card-top"><h2>함께 키우는 우리 반</h2><div class="tabs"><button class="active" data-period="week">주간</button><button data-period="month">월간</button></div></div><div class="rank-meta"><span id="season"></span><label>우리 반 <select id="class"></select></label></div><div id="rankings"></div><p class="hint">모든 반은 0P부터 시작하며, 이 브라우저에서 승인한 인증의 점수만 해당 반에 합산됩니다.</p></section></div>
+  <section class="card records" id="history"><div class="card-top"><div><h2>차곡차곡 쌓인 실천</h2><p>작은 행동 하나도, 소중한 기록이 돼요.</p></div><span class="pill">인증 기록 · 간단 검수</span></div><div id="records"></div></section>
+  <footer><b>✳ 초록반</b><p>이 브라우저에 저장되는 체험용 앱 · 친구·교사 검수는 버튼으로 체험할 수 있어요.<br>탄소 절감량은 기능 시연용 가정값(텀블러 0.05kg, 다회용품 0.03kg, 분리배출 0.02kg/회)입니다.</p></footer>
+</main><div id="toast" role="status" aria-live="polite"></div>
+</body></html>
